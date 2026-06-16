@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&family=Baloo+2:wght@500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  --ink: #15122b;
+  --purple: #5b4fe0;
+  --cyan: #2ed0c8;
+  --pink: #ff5da2;
+  --yellow: #ffd33d;
+  --yellow2: #ffc93c;
+  --green: #7ce05b;
+  --cream: #efedfb;
+  --cream2: #f3f1ff;
+  --dark: #211d3d;
+  --red: #e8385a;
+  --muted: #6b6685;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Baloo 2', system-ui, sans-serif;
+  color: var(--ink);
+}
+
+.font-display {
+  font-family: 'Lilita One', cursive;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+.halftone {
+  background-color: var(--purple);
+  background-image: radial-gradient(rgba(0, 0, 0, 0.15) 2.2px, transparent 2.4px);
+  background-size: 22px 22px;
+}
+
+.brutal {
+  border: 4px solid var(--ink);
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.brutal-sm {
+  border: 3px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.brutal-btn {
+  cursor: pointer;
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+
+.brutal-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 8px 8px 0 var(--ink);
+}
+
+.brutal-btn:active {
+  transform: translate(3px, 3px);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.brutal-btn:disabled {
+  cursor: not-allowed;
+}
+
+.brutal-btn:disabled:hover {
+  transform: none;
+}
+
+.title-stroke {
+  text-shadow:
+    -3px -3px 0 var(--ink),
+    3px -3px 0 var(--ink),
+    -3px 3px 0 var(--ink),
+    3px 3px 0 var(--ink),
+    8px 9px 0 rgba(0, 0, 0, 0.28);
+}
+
+.title-stroke-sm {
+  text-shadow:
+    -2px -2px 0 var(--ink),
+    2px -2px 0 var(--ink),
+    -2px 2px 0 var(--ink),
+    2px 2px 0 var(--ink),
+    5px 6px 0 rgba(0, 0, 0, 0.28);
+}
+
+.brutal-input {
+  outline: none;
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 700;
+  width: 100%;
+}
+
+.brutal-input::placeholder {
+  color: #a6a1c0;
+}
