@@ -39,7 +39,7 @@ function loadStored(): { username: string; session: QuizSession | null } {
     const raw = localStorage.getItem(STORAGE_KEY)
     if (raw) return JSON.parse(raw)
   } catch {
-    /* abaikan localStorage yang rusak */
+
   }
   return { username: '', session: null }
 }

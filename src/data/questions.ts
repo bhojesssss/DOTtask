@@ -4,7 +4,6 @@ export interface Question {
   id: number
   question: string
   options: string[]
-  /** index jawaban benar di dalam `options` */
   answer: number
 }
 

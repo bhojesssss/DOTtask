@@ -148,7 +148,7 @@ export default function Quiz() {
               TIME'S UP!
             </div>
             <p className="mb-7 mt-3 font-bold text-[#15122b]">
-              Oh no, you ran out of time for this question. The quiz is over —
+              Oh no, you ran out of time for this question. The quiz is over,
               let's see your results!
             </p>
             <button

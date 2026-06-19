@@ -48,7 +48,6 @@ export default function Result() {
         DONE
       </div>
 
-      /* Total score */
       <div className="brutal my-7 rounded-3xl bg-[#211d3d] px-12 py-7 text-center md:px-20">
         <div className="font-display text-sm tracking-[4px] text-[#9b93d6]">
           TOTAL SCORE
